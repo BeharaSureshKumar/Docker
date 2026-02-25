@@ -1,0 +1,179 @@
+# 🎯 START HERE - Spring Boot Project Guide
+
+**Project**: Spring Boot 3.2.0 with Java 21
+**Location**: D:\Projects\DokerExample
+**Created**: February 23, 2026
+**Status**: ✅ Ready to Use
+
+---
+
+## ⚡ QUICK START (5 Minutes)
+
+### 1. Open Terminal
+```bash
+cd D:\Projects\DokerExample
+```
+
+### 2. Build
+```bash
+mvn clean package
+```
+
+### 3. Run
+```bash
+mvn spring-boot:run
+```
+
+### 4. Test
+Open browser and visit:
+- Live endpoint: http://localhost:8080/api/live
+- Dead endpoint: http://localhost:8080/api/dead
+
+**That's it!** ✅
+
+---
+
+## 📚 DOCUMENTATION FILES
+
+| File | Purpose | Read Time |
+|------|---------|-----------|
+| **QUICKSTART.md** | Fast reference | 5 min |
+| **README.md** | Full documentation | 15 min |
+| **DEVELOPER_GUIDE.md** | Detailed reference | 30 min |
+| **SETUP_SUMMARY.md** | Setup information | 10 min |
+| **FILE_MANIFEST.md** | All files listed | 10 min |
+
+---
+
+## 🔌 YOUR API ENDPOINTS
+
+### Live (Always Returns 200)
+```
+GET http://localhost:8080/api/live
+```
+
+### Dead (Always Returns 503)
+```
+GET http://localhost:8080/api/dead
+```
+
+---
+
+## 📋 INCLUDED IN PROJECT
+
+✅ Spring Boot 3.2.0
+✅ Java 21
+✅ Maven build system
+✅ 2 REST API endpoints
+✅ Unit tests (JUnit 5)
+✅ Docker support
+✅ Docker Compose
+✅ Health monitoring
+✅ Complete documentation
+
+---
+
+## 🚀 COMMON COMMANDS
+
+```bash
+# Build
+mvn clean package
+
+# Run
+mvn spring-boot:run
+
+# Test
+mvn test
+
+# Docker
+docker-compose up --build
+
+# Check Java version
+java -version
+
+# Check Maven
+mvn -version
+```
+
+---
+
+## 🎓 NEXT STEPS
+
+### For Quick Start
+1. Run `mvn clean package`
+2. Run `mvn spring-boot:run`
+3. Visit http://localhost:8080/api/live
+4. Read QUICKSTART.md
+
+### For Development
+1. Open project in IDE
+2. Edit HealthController.java
+3. Add your own endpoints
+4. Run `mvn spring-boot:run`
+
+### For Deployment
+1. Run `mvn clean package`
+2. Run `docker-compose up --build`
+3. Access http://localhost:8080/api/live
+
+---
+
+## 💡 IMPORTANT FILES
+
+| File | What It Does |
+|------|--------------|
+| pom.xml | Maven configuration |
+| DemoApplication.java | Main Spring Boot app |
+| HealthController.java | REST API endpoints |
+| application.properties | Configuration |
+| Dockerfile | Docker setup |
+| docker-compose.yml | Docker Compose |
+
+---
+
+## 🆘 TROUBLESHOOTING
+
+**Port 8080 in use?**
+→ Edit application.properties, change port to 8081
+
+**Java 21 not found?**
+→ Check `java -version`, install Java 21 JDK
+
+**Maven not found?**
+→ Use `mvnw.cmd clean package` instead
+
+**Docker issues?**
+→ Ensure Docker Desktop is running
+
+---
+
+## ✅ QUICK CHECKLIST
+
+- [ ] Open D:\Projects\DokerExample
+- [ ] Run `mvn clean package`
+- [ ] Run `mvn spring-boot:run`
+- [ ] Test live endpoint: http://localhost:8080/api/live
+- [ ] Test dead endpoint: http://localhost:8080/api/dead
+- [ ] Read QUICKSTART.md
+- [ ] Explore the code
+- [ ] Start building!
+
+---
+
+## 📞 NEED HELP?
+
+1. **Quick answers**: See QUICKSTART.md
+2. **Detailed help**: See DEVELOPER_GUIDE.md
+3. **What's here**: See FILE_MANIFEST.md
+4. **Troubleshooting**: See DEVELOPER_GUIDE.md (Troubleshooting section)
+
+---
+
+## 🎉 YOU'RE READY!
+
+Everything is set up and ready to use.
+
+**Next**: `mvn clean package && mvn spring-boot:run`
+
+Good luck! 🚀
+

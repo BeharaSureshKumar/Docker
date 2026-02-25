@@ -1,0 +1,6 @@
+Here we expose this api with 8080 in spring boot applciation,
+but to access this from the docker continer we are using thiscmd and we will use the api with  another port
+docker run -p 3000:8080 -d springboot-docker
+as we are using 8080 in our spring boot application and we want to access it with 3000 port from docker container so we are using -p 3000:8080 in the cmd.
+
+http://localhost:3000/api/live
